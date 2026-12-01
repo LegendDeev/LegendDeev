@@ -1,11 +1,11 @@
 
-##👋 Hi, I'm Rajeev Ranjan Kumar
+## 👋 Hi, I'm Rajeev Ranjan Kumar
 
-#💻 Flutter Developer | MERN Stack Developer | Machine Learning Enthusiast
+# 💻 Flutter Developer | MERN Stack Developer | Machine Learning Enthusiast
 
 I’m a passionate developer who loves building real-world applications, developing full-stack web solutions, and exploring Machine Learning. I enjoy solving challenging problems, participating in hackathons, and continuously improving my technical skills.
 
-#🚀 About Me
+# 🚀 About Me
 
 📱 Building cross-platform mobile applications with Flutter.
 
